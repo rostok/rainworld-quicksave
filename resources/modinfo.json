@@ -1,0 +1,11 @@
+{
+  "id": "rostok.quicksave",
+  "name": "Quicksave",
+  "version": "0.1.0",
+  "authors": "rostok",
+  "description": "Main-menu Quick Save / Quick Load wrapping the game's backup system.",
+  "tags": [],
+  "requirements": [],
+  "requirements_names": [],
+  "checksum_override_version": false
+}
